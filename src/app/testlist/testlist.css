@@ -1,0 +1,11 @@
+* {
+    box-sizing: border-box;
+    transition: all .9s ease;
+}
+
+.answer:hover {
+    background: #7e7d7d;
+}
+.clock {
+    color: white;
+}

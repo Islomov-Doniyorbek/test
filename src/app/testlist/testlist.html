@@ -1,0 +1,26 @@
+<div class="wrapper w-full flex justify-center items-center h-screen">
+    <div class="w-120 pb-3 overflow-hidden bg-white rounded-3xl shadow-2xl shadow-[#c6c6c6] relative">
+        <div class="w-full bg-green-500 py-2 flex items-center justify-around px-1.5">
+            <span class="text-lg font-semibold text-gray-50">1/20</span>
+            <p></p>
+            <p class="flex items-center gap-x-2">
+                <mat-icon class="clock">schedule</mat-icon> <span class="text-white ">60s</span>
+            </p>
+        </div>
+        <div class="px-2  flex flex-col">
+            <p class="flex w-full px-1 py-4 border-b border-b-gray-300 text-2xl font-semibold"> {{tests[0].question}} </p>
+            <ul class="flex flex-col gap-y-2 py-3">
+                <li (click)="checkCorrectAnswer(tests[0].answers[0])" class="answer cursor-pointer w-full py-3 px-4 bg-gray-300 rounded-md border-b-gray-200">{{tests[0].answers[0].answer}}</li>
+                <li (click)="checkCorrectAnswer(tests[0].answers[1])" class="answer cursor-pointer w-full py-3 px-4 bg-gray-300 rounded-md border-b-gray-200"
+                    [class.bg-red-400]="!isCorrect"
+                    [class.bg-green-400]="isCorrect"
+                >{{tests[0].answers[1].answer}}</li>
+                <li class="answer cursor-pointer w-full py-3 px-4 bg-gray-300 rounded-md border-b-gray-200">{{tests[0].answers[2].answer}}</li>
+                <li class="answer cursor-pointer w-full py-3 px-4 bg-gray-300 rounded-md border-b-gray-200">{{tests[0].answers[3].answer}}</li>
+            </ul>
+        </div>
+        <div class="px-2 mt-4">
+            <button class="px-2 py-1 text-lg rounded-md font-semibold bg-blue-500 text-white">Keyingisi</button>
+        </div>
+    </div>
+</div>
